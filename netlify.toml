@@ -1,0 +1,7 @@
+[build]
+  # No build step needed — this is a functions-only site
+  command = "echo 'Functions only'"
+  publish = "public"
+
+[functions]
+  directory = "netlify/functions"

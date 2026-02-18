@@ -1,0 +1,12 @@
+{
+  "name": "validation-waitlist-api",
+  "version": "1.0.0",
+  "description": "Shared waitlist Netlify Function for all validation sites",
+  "private": true,
+  "scripts": {
+    "dev": "netlify dev"
+  },
+  "dependencies": {
+    "googleapis": "^140.0.0"
+  }
+}
